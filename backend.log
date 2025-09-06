@@ -1,0 +1,23 @@
+
+> backend@1.0.0 start
+> ts-node src/server.ts
+
+/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:859
+    return new TSError(diagnosticText, diagnosticCodes, diagnostics);
+           ^
+TSError: ⨯ Unable to compile TypeScript:
+src/server.ts(5,30): error TS6133: 'HarmCategory' is declared but its value is never read.
+src/server.ts(5,44): error TS6133: 'HarmBlockThreshold' is declared but its value is never read.
+
+    at createTSError (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:859:12)
+    at reportTSError (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:863:19)
+    at getOutput (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:1077:36)
+    at Object.compile (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:1433:41)
+    at Module.m._compile (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1871:10
+    at Object.require.extensions.<computed> [as .ts] (/Users/kedar/Documents/pyproj/temp2/guardian-angel/backend/node_modules/ts-node/src/index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1470:32)
+    at Module._load (node:internal/modules/cjs/loader:1290:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14) {
+  diagnosticCodes: [ 6133, 6133 ]
+}
